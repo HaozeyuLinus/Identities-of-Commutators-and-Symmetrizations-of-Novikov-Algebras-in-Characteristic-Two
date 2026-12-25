@@ -1,0 +1,89 @@
+Direct Q4 passed with 6 nested words.
+Direct Q6 passed with 18 nested words.
+Direct Q8 passed with 90 nested words.
+Direct square formulas passed for J8 and J12.
+Q4, Q6, their ell values, J8 and its square obstruction passed.
+Degree   Multidegrees   Multilinear image dimension
+     1              1                              1
+     2              2                              1
+     3              3                              2
+     4              5                              5
+     5              7                             15
+     6             11                             49
+     7             15                            169
+     8             22                            602
+All 66 multidegrees up to relabelling passed.
+All 720 permutations of Q6 agree modulo Jacobi and Q4.
+Degree   Multidegree   Formal   Jet   New
+     1   1                  1     1     0
+     2   2                  0     0     0
+     2   11                 1     1     0
+     3   3                  0     0     0
+     3   21                 1     1     0
+     3   111                2     2     0
+     4   4                  0     0     0
+     4   31                 1     1     0
+     4   22                 1     1     0
+     4   211                3     3     0
+     4   1111               6     5     1
+     5   5                  0     0     0
+     5   41                 1     1     0
+     5   32                 2     2     0
+     5   311                4     4     0
+     5   221                5     5     0
+     5   2111               9     9     0
+     5   11111             15    15     0
+     6   6                  0     0     0
+     6   51                 1     1     0
+     6   42                 2     2     0
+     6   411                5     5     0
+     6   33                 3     3     0
+     6   321                8     8     0
+     6   3111              14    14     0
+     6   222                9     9     0
+     6   2211              18    18     0
+     6   21111             30    30     0
+     6   111111            50    49     1
+     7   7                  0     0     0
+     7   61                 1     1     0
+     7   52                 3     3     0
+     7   511                6     6     0
+     7   43                 4     4     0
+     7   421               11    11     0
+     7   4111              20    20     0
+     7   331               13    13     0
+     7   322               17    17     0
+     7   3211              30    30     0
+     7   31111             51    51     0
+     7   2221              38    38     0
+     7   22111             64    64     0
+     7   211111           105   105     0
+     7   1111111          169   169     0
+     8   8                  0     0     0
+     8   71                 1     1     0
+     8   62                 3     3     0
+     8   611                7     7     0
+     8   53                 6     6     0
+     8   521               15    15     0
+     8   5111              27    27     0
+     8   44                 6     6     0
+     8   431               20    20     0
+     8   422               24    24     0
+     8   4211              46    46     0
+     8   41111             79    79     0
+     8   332               31    31     0
+     8   3311              53    53     0
+     8   3221              68    68     0
+     8   32111            114   114     0
+     8   311111           189   189     0
+     8   2222              82    81     1
+     8   22211            143   143     0
+     8   221111           234   234     0
+     8   2111111          378   378     0
+     8   11111111         603   602     1
+All 66 formal quotients by lower-degree identities passed.
+All 24 permutations of both representatives of J8 agree.
+Multilinear dimensions modulo Jacobi, Q4, Q6: 1 1 2 5 15 49 169 603
+Degree 8 has one remaining multilinear relation with ell = 1.
+In (2,2,2,2), J8 reduces the formal dimension from 82 to 81.
+All characteristic-two checks passed.
